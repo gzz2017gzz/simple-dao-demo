@@ -1,5 +1,5 @@
 
-> 🏠 Back to Home: [SimpleDAO Core Features & Design Philosophy](https://github.com/gzz2017gzz/simple-dao)
+> 🏠 Back to Home: [SimpleDAO Core Features & Design Philosophy](https://github.com/gzz2017gzz/simple-dao/blob/master/readme.en.md)
 
 
 ## 🚀 Quick Start
